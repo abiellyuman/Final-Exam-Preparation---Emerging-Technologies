@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn emerging aviation technologies with beginner lessons, interactive formulas, and exam practice.">
+  <meta name="theme-color" content="#101419">
+  <title>Flight Deck · Emerging Technologies</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Course navigation">
+      <a class="brand" href="#overview"><span class="brand-mark" aria-hidden="true"></span><span>Flight Deck<small>EMERGING TECHNOLOGIES</small></span></a>
+      <nav class="side-nav">
+        <p class="nav-label">WORKSPACE</p>
+        <a href="#overview" data-nav="overview"><span aria-hidden="true">▦</span> Overview</a>
+        <a href="#lab" data-nav="lab"><span aria-hidden="true">∿</span> Formula Lab</a>
+        <a href="#practice" data-nav="practice"><span aria-hidden="true">◇</span> Exam Practice</a>
+        <a href="#notes" data-nav="notes"><span aria-hidden="true">▤</span> My Notes</a>
+        <p class="nav-label chapters-label">COURSE CHAPTERS</p>
+        <div id="chapter-nav"></div>
+      </nav>
+      <div class="side-progress">
+        <div class="progress-title"><strong>Study progress</strong><span id="progress-count">0 / 4</span></div>
+        <progress id="progress-bar" value="0" max="4" aria-label="Study progress"></progress>
+        <small id="progress-caption">0 of 4 chapters marked studied</small>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumbs">
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Toggle course menu">☰</button>
+          <span>Course workspace</span><span class="crumb-divider" aria-hidden="true">/</span><strong id="breadcrumb">Overview</strong>
+        </div>
+        <a class="source-link" href="https://github.com/abiellyuman/Final-Exam-Preparation---Emerging-Technologies/tree/main" target="_blank" rel="noopener">Course PDFs <span class="external-icon" aria-hidden="true"></span></a>
+      </header>
+      <main id="main" tabindex="-1">
+        <div id="overview" class="page">
+          <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-art" aria-hidden="true"></div>
+            <div class="hero-content">
+              <p class="eyebrow"><span></span> FINAL EXAM PREPARATION</p>
+              <h1 id="hero-heading">Emerging<br>Technologies</h1>
+              <p>From the sensors on an aircraft to the systems that guide it through the sky. Learn the basics, try the formulas, and practice for the final.</p>
+              <div class="hero-actions">
+                <a class="button primary" id="start-link" href="#chapter-6">Start Chapter 6 <span aria-hidden="true">→</span></a>
+                <a class="button secondary" href="#lab"><span aria-hidden="true">∿</span> Open Formula Lab</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="overview-section" aria-labelledby="modules-heading">
+            <header class="section-heading">
+              <div><h2 id="modules-heading">Course chapters</h2><p>Start with the plain-English lessons, then test what you remember.</p></div>
+              <span class="section-meta">4 CHAPTERS</span>
+            </header>
+            <div id="chapter-cards" class="chapter-grid"></div>
+          </section>
+
+          <section class="overview-section tools-section" aria-labelledby="tools-heading">
+            <header class="section-heading">
+              <div><h2 id="tools-heading">Practice what you learn</h2><p>Explore the numbers from the slides and check your understanding.</p></div>
+            </header>
+            <div class="tool-grid">
+              <a class="tool-card" href="#lab"><span class="chapter-icon lime" aria-hidden="true">∿</span><div><h3>Formula Lab</h3><p>Move sliders to see how the results and graphs change.</p></div><span class="card-arrow" aria-hidden="true">→</span></a>
+              <a class="tool-card" href="#practice"><span class="chapter-icon purple" aria-hidden="true">◇</span><div><h3>Exam Practice</h3><p>Answer questions and see the reasoning after each one.</p></div><span class="card-arrow" aria-hidden="true">→</span></a>
+            </div>
+          </section>
+        </div>
+
+        <section id="chapter-page" class="page inner-page" hidden aria-labelledby="chapter-heading"></section>
+        <section id="lab-page" class="page inner-page" hidden aria-labelledby="lab-heading">
+          <header class="page-intro"><p class="eyebrow"><span></span> INTERACTIVE EXAMPLES</p><h1 id="lab-heading">Formula Lab</h1><p>Change one input at a time and watch what happens. Each example points back to the course slides.</p></header>
+          <div id="lab-tabs" class="tab-list" role="tablist" aria-label="Experiments"></div>
+          <div id="lab-panel" class="lab-panel" role="tabpanel" tabindex="0"></div>
+        </section>
+        <section id="practice-page" class="page inner-page" hidden aria-labelledby="practice-heading">
+          <header class="page-intro"><p class="eyebrow"><span></span> RETRIEVAL PRACTICE</p><h1 id="practice-heading">Exam Practice</h1><p>Pick a chapter or mix them all. Each answer comes with an explanation you can use to revise.</p></header>
+          <div id="practice-panel"></div>
+        </section>
+        <section id="notes-page" class="page inner-page" hidden aria-labelledby="notes-heading">
+          <header class="page-intro"><p class="eyebrow"><span></span> STUDY WORKSPACE</p><h1 id="notes-heading">My Notes</h1><p>Write down what clicked, what still feels unclear, and what you want to review before the exam.</p></header>
+          <div class="quiz-card notes-card">
+            <label for="study-notes">Personal study notes</label>
+            <textarea id="study-notes" rows="12" placeholder="What can you explain in your own words?"></textarea>
+            <div class="notes-actions"><p id="note-status" role="status">Notes stay in this browser. Download a copy to take them to another device.</p><button class="button primary" type="button" id="download-notes">Download notes</button></div>
+          </div>
+        </section>
+        <footer class="footer"><span>Flight Deck · Emerging Technologies</span><a href="https://github.com/abiellyuman/Final-Exam-Preparation---Emerging-Technologies" target="_blank" rel="noopener">View on GitHub <span class="external-icon" aria-hidden="true"></span></a></footer>
+      </main>
+    </div>
+  </div>
+  <noscript><p class="noscript">Enable JavaScript to use the lessons, formula lab, and practice questions.</p></noscript>
+</body>
+</html>
