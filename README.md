@@ -10,6 +10,6 @@ To run the site locally, serve the `docs` directory from the repository root.
 python3 -m http.server 4173 --directory docs
 ```
 
-Open `http://localhost:4173/`. The site uses plain HTML, CSS, and JavaScript. GitHub Pages serves `main` from `/docs`. The copies under `docs/sources/` let the site open the PDFs and jump to individual pages. If you update a source PDF, update its copy there too.
+Open `http://localhost:4173/`. The site uses plain HTML, CSS, and JavaScript. To enable GitHub Pages, go to **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/docs`, then save. The copies under `docs/sources/` let the site open the PDFs and jump to individual pages. If you update a source PDF, update its copy there too.
 
 Chapter progress, quiz results, and personal notes are saved in your current browser. Use **Download notes** to keep a separate copy or transfer your notes between devices.
